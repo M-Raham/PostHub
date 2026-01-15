@@ -1,0 +1,22 @@
+PostHub - Email Verification
+
+Hello <%= @user.name %>,
+
+Thank you for registering with PostHub! To complete your registration and verify your email address, please use the One-Time Password (OTP) below:
+
+Your OTP Code: <%= @otp_code %>
+
+Valid for 10 minutes
+
+SECURITY NOTICE:
+- Never share this OTP code with anyone
+- PostHub staff will never ask for your OTP
+- If you didn't request this code, please ignore this email
+
+Enter this code on the verification page to activate your account. If you didn't create an account with PostHub, you can safely ignore this email.
+
+---
+This is an automated message, please do not reply to this email.
+If you have any questions or need support, please contact us at support@posthub.com
+
+© <%= Date.current.year %> PostHub. All rights reserved.
